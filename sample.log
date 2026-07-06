@@ -1,0 +1,10 @@
+2023-10-27 10:00:01 [INFO] Application started successfully. - duration: 15 ms
+2023-10-27 10:00:05 [INFO] User login successful. UserID: 1024 - duration: 120 ms
+2023-10-27 10:01:12 [WARNING] Memory usage high (85%). - duration: 0 ms
+2023-10-27 10:05:30 [ERROR] Database connection failed. Timeout. - duration: 5000 ms
+2023-10-27 10:06:00 [INFO] Retrying database connection... - duration: 10 ms
+2023-10-27 10:06:05 [INFO] Database connection established. - duration: 250 ms
+2023-10-27 10:10:22 [ERROR] NullPointerException in DataProcessor module. - duration: 45 ms
+2023-10-27 10:15:00 [INFO] Data processing job completed. - duration: 3400 ms
+2023-10-27 10:15:01 [WARNING] API rate limit approaching for endpoint /v1/users. - duration: 2 ms
+2023-10-27 10:20:00 [INFO] Application shutdown gracefully. - duration: 300 ms
